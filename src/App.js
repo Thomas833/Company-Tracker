@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Home from './pages/Home';
 import Applications from './pages/Applications';
 import AddApplication from './pages/AddApplication';
-import './App.css';
+import './styles/App.css';
 
 function App() {
   return (
